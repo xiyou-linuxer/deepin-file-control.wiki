@@ -12,7 +12,7 @@ hook框架主要由四个函数模块和两个枚举类型组成。
 |枚举类型|含义|
 |---|---|
 |enum TYPE_HOOK{OPEN_CALL=0,CLOSE_CALL}|启动hook函数的系统调用:open或者为close|
-| enum MONITOR_STATE{OPEN_SAVE_OK,CLOSE_GET_OK,OPEN_SAVE_FAILT,CLOSE_GET_FAILT,USOCKET_FAILT,UCONNECT_FAILT,UWRITE_FAILT}|备份和取备份成功，以及失败返回|
+|enum MONITOR_STATE{OPEN_SAVE_OK,CLOSE_GET_OK,OPEN_SAVE_FAILT,CLOSE_GET_FAILT,USOCKET_FAILT,UCONNECT_FAILT,UWRITE_FAILT}|备份和取备份成功，以及失败返回|
 
 ## Client.cpp
 client框架主要由线程池+事件封装类队列和epoll组成
