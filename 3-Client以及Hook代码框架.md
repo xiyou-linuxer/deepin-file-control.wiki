@@ -139,5 +139,4 @@ class Monitored_event{
 ```
 类方法的实现细节中会相继添加一些类成员或者是类成员函数
 
-## 客户端框架流程图
-![client框架图](https://github.com/jialuhu/picture/blob/master/client.png?raw=true)
+![](https://github.com/jialuhu/picture/blob/master/client.png?raw=true)
