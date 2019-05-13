@@ -25,7 +25,7 @@ client框架主要由线程池+事件封装类队列和epoll组成
 |threadpool|线程池处理任务队列中的任务事件|
 
 |epoll|事件表|模式|
-|---|---|
+|---|---|---|
 |epoll相关函数|Unix域的套接字、与远程服务器连接的套接字|本地Unix套接字采用ET模式与非EPOLLOENSHOT模式，远程连接的套接字采用ET模式+EPOLLONESHOT模式|
 
 
